@@ -1,0 +1,12 @@
+# Core project: Python 3.10+ and numpy (used by the vector store, even when BM25 is the default).
+numpy>=1.26
+
+# Default retrieval: sentence embeddings (all-MiniLM-L6-v2, downloaded once from Hugging Face).
+sentence-transformers>=3.0
+
+# Optional: word-vector embeddings (only for RETRIEVAL_MODE dense/hybrid with EMBEDDER = "wordvec").
+spacy>=3.8,<3.9
+en_core_web_md @ https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl
+
+# Optional: Claude writes the replies (also needs ANTHROPIC_API_KEY).
+anthropic>=0.40.0

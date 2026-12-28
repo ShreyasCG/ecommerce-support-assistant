@@ -1,0 +1,40 @@
+query,expected_pid
+Where can I see the progress of my parcel?,faq:Q1.2
+How do I know when my purchase left the warehouse?,faq:Q1.2
+Can I send my package to a different house after buying?,faq:Q1.3
+What do the status labels on my purchase mean?,faq:Q1.4
+Is there a fee for delivery if I spend less than 1000 rupees?,faq:Q2.1
+Do you add a charge for transport on small orders?,faq:Q2.1
+How many days until my package reaches me?,faq:Q2.2
+Do you ship to small villages and remote pin codes?,faq:Q2.3
+My delivery is late, what can I do?,faq:Q2.4
+How long do I have to send back something I bought?,faq:Q3.1
+What is the procedure to give an item back?,faq:Q3.2
+When does the money come back to my account after sending an item back?,faq:Q3.3
+The item I got is broken, what should I do?,faq:Q3.4
+Can I pay cash when the courier arrives?,faq:Q4.1
+Are my card details safe when I buy online?,faq:Q4.2
+My transaction failed but the bank took the money, what now?,faq:Q4.3
+Can I stop an order I just placed?,faq:Q5.1
+Does my laptop monitor have a guarantee?,faq:Q6.1
+How do I reach your helpdesk?,faq:Q6.2
+How much warranty period do electronics get?,policy:Warranty Policy
+Do cancelled orders get refunded automatically?,policy:Cancellation Policy
+What items can never be returned?,policy:Returns & Refunds Policy
+Are hygiene products eligible for return?,policy:Returns & Refunds Policy
+Which days do you process orders?,policy:Shipping Policy
+Do you keep my personal information private?,policy:Privacy
+Is it safe to enter my card number on your site?,policy:Payment & Security
+What identifiers do I need for a warranty claim?,policy:Warranty Policy
+Can I cancel after the courier has picked up the parcel?,policy:Cancellation Policy
+How quickly are failed payments reversed?,policy:Payment & Security
+What is the email address for help?,policy:Support
+Do you share my data with delivery partners?,policy:Privacy
+What is the weather in Mumbai today?,none
+Can you write me a poem about cats?,none
+Who won the cricket match yesterday?,none
+How do I bake a chocolate cake?,none
+What is the capital of France?,none
+Can you recommend a good movie?,none
+How do I change my password for my bank account?,none
+Tell me a joke,none

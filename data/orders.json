@@ -1,0 +1,74 @@
+[
+  {
+    "order_id": "ORD1001",
+    "customer_email": "asha@example.com",
+    "items": [{"product_id": "P1001", "name": "Wireless Earbuds", "qty": 1}],
+    "status": "Delivered",
+    "order_date": "2026-12-20",
+    "shipped_date": "2026-12-21",
+    "delivered_date": "2026-12-24",
+    "tracking_id": "TRK908101",
+    "payment": {"status": "paid", "method": "UPI", "amount_inr": 2499},
+    "refund": null
+  },
+  {
+    "order_id": "ORD1002",
+    "customer_email": "ravi@example.com",
+    "items": [{"product_id": "P1006", "name": "24-inch Monitor (Full HD)", "qty": 1}],
+    "status": "Shipped",
+    "order_date": "2026-12-24",
+    "shipped_date": "2026-12-26",
+    "delivered_date": null,
+    "tracking_id": "TRK908102",
+    "payment": {"status": "paid", "method": "Credit card", "amount_inr": 9999},
+    "refund": null
+  },
+  {
+    "order_id": "ORD1003",
+    "customer_email": "meera@example.com",
+    "items": [{"product_id": "P1003", "name": "65W GaN Charger", "qty": 1}],
+    "status": "Processing",
+    "order_date": "2026-12-27",
+    "shipped_date": null,
+    "delivered_date": null,
+    "tracking_id": null,
+    "payment": {"status": "paid", "method": "Debit card", "amount_inr": 1999},
+    "refund": null
+  },
+  {
+    "order_id": "ORD1004",
+    "customer_email": "ravi@example.com",
+    "items": [{"product_id": "P1002", "name": "Over-Ear Headphones", "qty": 1}],
+    "status": "Cancelled",
+    "order_date": "2026-12-15",
+    "shipped_date": null,
+    "delivered_date": null,
+    "tracking_id": null,
+    "payment": {"status": "refunded", "method": "Net banking", "amount_inr": 3799},
+    "refund": {"status": "processed", "amount_inr": 3799, "expected_by": "2026-12-30", "reference": "RFN55501"}
+  },
+  {
+    "order_id": "ORD1005",
+    "customer_email": "asha@example.com",
+    "items": [{"product_id": "P1010", "name": "Power Bank 20,000mAh", "qty": 1}],
+    "status": "Delivered",
+    "order_date": "2026-12-06",
+    "shipped_date": "2026-12-08",
+    "delivered_date": "2026-12-10",
+    "tracking_id": "TRK908105",
+    "payment": {"status": "paid", "method": "UPI", "amount_inr": 2499},
+    "refund": null
+  },
+  {
+    "order_id": "ORD1006",
+    "customer_email": "meera@example.com",
+    "items": [{"product_id": "P1001", "name": "Wireless Earbuds", "qty": 1}],
+    "status": "Processing",
+    "order_date": "2026-12-26",
+    "shipped_date": null,
+    "delivered_date": null,
+    "tracking_id": null,
+    "payment": {"status": "failed_amount_debited", "method": "Net banking", "amount_inr": 2499, "transaction_ref": "TXN778812"},
+    "refund": {"status": "under_reversal", "amount_inr": 2499, "expected_by": "2027-01-05", "reference": "RFN55602"}
+  }
+]

@@ -1,0 +1,49 @@
+query,expected_intent,expected_escalated
+Where is my order ORD1002?,order_status,no
+Can you track my package?,order_status,no
+Has my order shipped yet?,order_status,no
+What is the status of my order ORD1003?,order_status,no
+When will my order arrive?,delivery_time,no
+How long does delivery take?,delivery_time,no
+Do you deliver to Kerala?,delivery_time,no
+Can I change my delivery address?,address_change,no
+I want to update the shipping address for ORD1003,address_change,no
+How do I cancel my order?,cancel_order,no
+Cancel ORD1003 please,cancel_order,no
+Can I cancel after the order has shipped?,cancel_order,no
+What is your return policy?,return_process,no
+How many days do I have to return an item?,return_process,no
+Can I replace a damaged product?,return_process,no
+I want to return my headphones,return_request,no
+Please start a return for ORD1001,return_request,no
+Where is my refund?,refund_status,no
+I haven't received my refund for ORD1004,refund_status,no
+What is the refund timeline for returned items?,refund_status,no
+My payment failed but money was deducted.,payment_failure,no
+The amount was debited twice for one order,payment_failure,no
+I was double charged for my order,payment_failure,no
+What payment methods do you accept?,payment_methods,no
+Is cash on delivery available?,payment_methods,no
+Do you accept UPI?,payment_methods,no
+Do you charge for shipping?,shipping_charges,no
+Is shipping free?,shipping_charges,no
+How much is the shipping fee?,shipping_charges,no
+What is your warranty policy?,warranty,no
+Does the monitor come with a warranty?,warranty,no
+How do I contact customer support?,contact_support,no
+What is your support email?,contact_support,no
+Does the 24-inch monitor have HDMI?,product_spec_query,no
+What is the battery life of the wireless earbuds?,product_spec_query,no
+Is the 65W charger GaN?,product_spec_query,no
+Which power bank has the highest capacity?,product_spec_query,no
+Are the over-ear headphones wired?,product_spec_query,no
+Tell me about the Wireless Earbuds,product_spec_query,no
+What is the price of the 65W GaN charger?,product_spec_query,no
+Hi,greeting,no
+"Hello,  how are you?",greeting,no
+I want to talk to a human,human_handoff,yes
+"This is a scam,  someone charged my card",human_handoff,yes
+I want to file a complaint,human_handoff,yes
+Let me speak to your manager,human_handoff,yes
+What is the weather in Mumbai today?,out_of_scope,no
+Can you write me a poem?,out_of_scope,no
