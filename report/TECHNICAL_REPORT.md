@@ -1,5 +1,8 @@
-# E-commerce Customer Support Assistant: Technical Report
-
+---
+title: "E-commerce Customer Support Assistant: Technical Report"
+author: "SHREYAS CG"
+date: "December 2026"
+---
 ## 1. Problem understanding and scope
 
 Online stores get large volumes of repetitive questions: where is my order, how do I
