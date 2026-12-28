@@ -197,5 +197,25 @@ class VectorRetrievalTests(unittest.TestCase):
         self.assertGreater(float(a @ b), float(a @ c))
 
 
+class WebChatTests(unittest.TestCase):
+    def test_session_keeps_order_details_between_messages(self):
+        import web_app
+        sid = "test-session-1"
+        first = web_app.chat(sid, "Where is my order?")
+        self.assertTrue(first["needs_info"])
+        second = web_app.chat(first["session"], "ORD1002 ravi@example.com")
+        self.assertIn("Shipped", second["text"])
+
+    def test_new_session_is_created_when_missing(self):
+        import web_app
+        result = web_app.chat("", "hi")
+        self.assertTrue(result["session"])
+        self.assertEqual(result["intent"], "greeting")
+
+    def test_page_is_served(self):
+        import web_app
+        self.assertIn("E-commerce support assistant", web_app.PAGE)
+
+
 if __name__ == "__main__":
     unittest.main()

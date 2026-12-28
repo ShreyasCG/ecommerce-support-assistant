@@ -153,7 +153,7 @@ label would be reasonable.
 
 ### 5.3 Tests
 
-24 unit tests (`tests/test_assistant.py`) cover intent rules, ID and email extraction,
+27 unit tests (`tests/test_assistant.py`) cover intent rules, ID and email extraction,
 the return window, the privacy rule, product feature checks, multi-turn slots, escalation,
 the off-topic guard, and the vector store (save, load, search). All pass.
 
@@ -183,6 +183,7 @@ production would need a retention period and a review of what is stored.
   on real customer messages will be lower until they are tuned.
 - Return requests are kept in memory and are lost when the process stops.
 - The Claude reply path is untested against the live API.
+- The browser interface uses Python's built-in server. It is for demos, not production traffic.
 
 ## 8. Future work
 
@@ -191,7 +192,7 @@ production would need a retention period and a review of what is stored.
    the team.
 3. Use Claude's tool use in place of the rules, and compare intent accuracy and tool-call
    errors.
-4. Add authentication, persistent storage for returns and tickets, and a web interface.
+4. Add authentication and persistent storage for returns and tickets.
 
 ## 9. How to reproduce
 

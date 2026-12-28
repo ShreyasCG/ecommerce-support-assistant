@@ -15,7 +15,8 @@ cd ecommerce-support-assistant
 pip install numpy                          # the only required package for BM25 mode
 pip install sentence-transformers          # for the default sentence embeddings (first run downloads a model)
 python3 app.py                             # chat in the terminal
-python3 -m unittest discover -s tests -v   # 24 tests
+python3 web_app.py                         # chat in the browser at http://127.0.0.1:8000
+python3 -m unittest discover -s tests -v   # 27 tests
 python3 eval/run_eval.py                   # intent accuracy      -> eval/results.md
 python3 eval/run_retrieval_eval.py         # retrieval comparison -> eval/retrieval_results.md
 python3 eval/demo_conversations.py         # sample transcripts   -> logs/sample_conversations.md
@@ -159,7 +160,7 @@ is the safe fallback. Averaged word vectors do worst at the default threshold.
 That list was written by reading the failed queries, so the gain on this test set is
 optimistic. A fair test needs new, unseen paraphrases.
 
-Unit tests: 24 tests in `tests/test_assistant.py`. They cover intent rules, ID and email
+Unit tests: 27 tests in `tests/test_assistant.py`. They cover intent rules, ID and email
 extraction, the return window, privacy checks, product feature checks, multi-turn slot
 filling, escalation, the off-topic guard, and the vector store.
 
@@ -168,6 +169,8 @@ filling, escalation, the off-topic guard, and the vector store.
 ```
 ecommerce-support-assistant/
 ├── app.py                       # terminal chat
+├── web_app.py                   # browser chat (standard library only)
+├── docs/DEMO.md                 # 5-minute demo script
 ├── assistant/
 │   ├── agent.py                 # routing: the main logic
 │   ├── intents.py               # intent rules, order ID and email extraction
@@ -224,4 +227,3 @@ ecommerce-support-assistant/
 1. Evaluate the sentence model and the BM25 fallback on a fresh, unseen paraphrase set.
 2. Collect real customer messages (anonymised) to replace our hand-written test sets.
 3. Let Claude choose tools itself (tool use) instead of the rules, and compare accuracy.
-4. Add a simple web UI on top of `SupportAssistant.reply()`.
